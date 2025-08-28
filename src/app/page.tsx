@@ -9,6 +9,7 @@ import Slide06Creative from './slides/Slide06Creative';
 import Slide07Project from './slides/Slide07Project';
 import Slide08Services from './slides/Slide08Services';
 import Slide09Team from './slides/Slide09Team';
+import ColorFooter from './components/Footer';
 
 export default function HomePage() {
   return (
@@ -23,6 +24,7 @@ export default function HomePage() {
       <Slide07Project />
       <Slide08Services />
       <Slide09Team />
+      <ColorFooter />
     </main>
   );
 }
